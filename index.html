@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Therapist Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Therapist Finder</h1>
+    <p>Find the right therapist near you</p>
+</header>
+
+<div class="search-section">
+    <h2>Search Therapists</h2>
+
+    <input id="cityInput" type="text" placeholder="Enter city or area">
+
+    <select id="specializationInput">
+        <option value="">Select Specialization</option>
+        <option value="Depression">Depression</option>
+        <option value="Anxiety">Anxiety</option>
+        <option value="Marriage Counseling">Marriage Counseling</option>
+        <option value="Child Therapy">Child Therapy</option>
+        <option value="Trauma">Trauma / PTSD</option>
+    </select>
+
+    <select id="typeInput">
+        <option value="">Select Online / In-Person</option>
+        <option value="Online">Online</option>
+        <option value="In-Person">In-Person</option>
+    </select>
+
+    <button class="btn-animate" id="searchBtn">Search</button>
+</div>
+
+<div class="therapist-card" data-city="Lahore" data-spec="Anxiety Depression" data-type="In-Person">
+    <h3>Dr. Sarah Khan</h3>
+    <p><strong>Specialization:</strong> Anxiety, Depression</p>
+    <p><strong>Location:</strong> Lahore</p>
+    <p><strong>Experience:</strong> 8 years</p>
+    <button class="btn-animate">Contact</button>
+</div>
+
+<div class="therapist-card" data-city="Karachi" data-spec="Marriage Counseling" data-type="Online">
+    <h3>Dr. Ahmed Raza</h3>
+    <p><strong>Specialization:</strong> Marriage Counseling</p>
+    <p><strong>Location:</strong> Karachi</p>
+    <p><strong>Experience:</strong> 12 years</p>
+    <button class="btn-animate">Contact</button>
+</div>
+
+<footer>
+    <p>© 2025 Therapist Finder — All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
